@@ -1,4 +1,4 @@
-![version](https://img.shields.io/badge/version-1.1.0-4FC3F7)
+![version](https://img.shields.io/badge/version-1.2.0-4FC3F7)
 ![platform](https://img.shields.io/badge/platform-Windows%20%7C%20Android-8CD9B8)
 ![release](https://img.shields.io/badge/release-stable-FFB74D)
 
