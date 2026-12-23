@@ -1,7 +1,7 @@
 <img width="2048" height="1152" alt="image" src="https://github.com/user-attachments/assets/4eb1d0e8-324b-4963-91b6-48717a994d67" />
 
 
-![version](https://img.shields.io/badge/version-1.2.0-4FC3F7)
+![version](https://img.shields.io/badge/version-1.2.1-4FC3F7)
 ![platform](https://img.shields.io/badge/platform-Windows%20%7C%20Android-8CD9B8)
 ![GitHub release](https://img.shields.io/github/v/release/DelitrumDev/synapse)
 # Synapse
